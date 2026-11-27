@@ -1,2 +1,6 @@
 <?php
 echo "hello. it's me";
+?>
+<br><br>
+<a href="index.php">to index</a><br>
+<a href="contact.php">to contact</a>
