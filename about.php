@@ -1,5 +1,6 @@
 <?php
 echo "hello. it's me";
+echo "this is othere test";
 ?>
 
 <br><br>
@@ -8,4 +9,5 @@ echo "hello. it's me";
 
 
 <a href="index.php">index</a>
+<br> hi there. how r u?
 
