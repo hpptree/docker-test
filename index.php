@@ -15,3 +15,7 @@ try {
     echo "<h1>DB 연결 실패</h1>";
     echo "<p>" . $e->getMessage() . "</p>";
 }
+?>
+
+<a href="about.php">about</a>
+<a href="contact.php">contact</a>
