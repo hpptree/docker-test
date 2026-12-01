@@ -1,8 +1,8 @@
 <?php
-$host = "localhost"
-$dbname = MYSQL_DATABASE;
-$user = MYSQL_USER;
-$pass = MYSQL_PASSWORD;
+$host = "db";
+$dbname = getenv('MYSQL_DATABASE') ?: 'study_db';
+$user = getenv('MYSQL_USER') ?: 'devuser';
+$pass = getenv('MYSQL_PASSWORD') ?: 'devpass';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $user, $pass);
