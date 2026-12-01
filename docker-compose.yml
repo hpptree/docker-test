@@ -11,6 +11,8 @@
 
   php:
     build: .
+    env_file:
+      - .env
     volumes:
       - ./:/var/www/html
     depends_on:
